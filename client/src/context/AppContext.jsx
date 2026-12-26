@@ -12,6 +12,7 @@ export const AppProvider = ({children}) => {
 
     const [isAdmin, setIsAdmin] = useState(false)
     const [shows, setShows] = useState([])
+    const [isLoadingShows, setIsLoadingShows] = useState(true)
     const [favoriteMovies, setFavoriteMovies] = useState([])
 
     const image_base_url = import.meta.env.VITE_TMDB_IMAGE_BASE_URL;
@@ -39,6 +40,7 @@ export const AppProvider = ({children}) => {
     }
 
     const fetchShows = async () => {
+        setIsLoadingShows(true)
         try {
             const {data} = await axios.get('/api/show/all')
             if(data.success){
@@ -49,6 +51,8 @@ export const AppProvider = ({children}) => {
         } catch (error) {
             console.error(error);
             toast.error(error.response?.data?.message || error.message || 'Failed to load shows')
+        } finally {
+            setIsLoadingShows(false)
         }
     }
 
@@ -81,7 +85,7 @@ export const AppProvider = ({children}) => {
     const value = {
         axios,
         fetchIsAdmin,
-        user,getToken, navigate, isAdmin,shows, fetchShows,
+        user,getToken, navigate, isAdmin,shows, fetchShows, isLoadingShows,
         favoriteMovies, fetchFavoriteMovies, image_base_url
     }
     return (
