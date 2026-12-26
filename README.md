@@ -114,9 +114,24 @@ Razz-Show/
     └── routes/                 # Express API routes
 ```
 
-## Contact
+## 📞 Contact & Support
 
-- **Author:** Vikash Kumar
-- **Institution:** Jagannath University, Jaipur, Rajasthan, India
-- [LinkedIn](https://linkedin.com/in/vikashkr980)
-- [GitHub](https://github.com/Vikash-980)
+<div align="left">
+  <p><strong>Author:</strong> Vikash Kumar</p>
+  <p><strong>Institution:</strong> Jagannath University, Jaipur, Rajasthan, India</p>
+
+  <a href="https://linkedin.com/in/vikashkr980" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/Vikash-980" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+
+  <blockquote><em>Note: If you are interested in collaborating on this project or have any queries, feel free to reach out via any of the platforms above. 🚀</em></blockquote>
+</div>
+
+<br>
+
+<div align="center">
+  <i>Built with ❤️ &amp; Code. If you find this useful, please give it a ⭐!</i>
+</div>
